@@ -1,0 +1,6 @@
+build/
+dist/
+release/
+vcpkg_installed/
+vcpkg_cache/
+__pycache__/

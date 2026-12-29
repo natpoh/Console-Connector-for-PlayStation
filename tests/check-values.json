@@ -1,0 +1,301 @@
+{
+ "_note": "Every input here is made up. No value comes from a real console, a real account or any test of another project.",
+ "pairing": {
+  "ps4": {
+   "filler": "c87511b358d1e26e1b0c2853c34bafc70990db1135575d9a334fe6eec58b12e7a4f928fdc3265aed70608d54b029c47408f6852cb99a74600a1f00108f6a15ed3292ce0934435c448ed73ebdd39b6f339de9875f6e678e646a88f9ef091a660c9a38b767e6e3bf0c1fa8d97f521388f694ae5bdf4bee2951d6202fc70ef3a8dcb814a416248863cad6fa9aa89ec62a88629874ae30bbb35357d221c4d64131b1b62dd0d758dc7879c10bdbb475f27354e470eb07a5eee2005ed05a9cbfb8005cfb234ac5daada75ab2c0b757f234e0d520408155b13e906e433bd6c029fdf1ab872be00d2ee63e1755d50b57b8464c8913a551185e909753f7b6aeb8ad436574a05232c5a79b433c333da02750016333623e6615a7f0c3a70a768f3b94e10cc38b5460519e0d7af67dc9308ab1812c4b351e5ff6af5531056efc2c7a090bd37c62a1091c0bb922b63ba24ae9560d29b9ba9ccd0396cef9470bb140bbf4685240fb05e111c1a440ad92d9771077c367b7b1ff0165bd9f9002a12da9ea42ba3fe2f2edf5c464d3bee786786f0224fc7014434c7c6544891043e3b066ee377b9b7287dc852ad18d3a64c993fa9c745356cfa19d8bd836cdb710063a38b501b230940e4d43b1665f0d384ebeada8ce4a84021df6150e7596ee4d75ab4aca3329c442",
+   "salt": "c695fa4b9e3417eeaacc04a9fdfcab78",
+   "number_on_screen": "12345678",
+   "account": "0x123456789abcdef",
+   "key_row": 28,
+   "mask_row": 25,
+   "masked_salt": "c8a97b60d2f7b58a28052ccf8e78cdad",
+   "key": "b5346b0ea76a84ba0b7fce50cb7614b2",
+   "text": "Client-Type: dabfa2ec873de5839bee8d3f4c0239c4282c07c25c6077a2931afcf0adc0d34f\r\nNp-AccountId: 782riWdFIwE=\r\n",
+   "body": "c87511b358d1e26e1b0c2853c34bafc70990db1135575d9a334fe6eec58b12e7a4f928fdc3265aed70608d54b029c47408f6852cb99a74600a1f00108f6a15ed3292ce0934435c448ed73ebdd39b6f339de9875f6e678e646a88f9ef091a660c9a38b767e6e3bf0c1fa8d97f521388f694ae5bdf4bee2951d6202fc70ef3a8dcb814a416248863cad6fa9aa89ec62a88629874ae30bbb35357d221c4d64131b1b62dd0d758dc7879c10bdbb475f27354e470eb07a5eee2005ed05a9cbfb8005cfb234ac5daada728052ccf8e78cdadd520408155b13e906e433bd6c029fdf1ab872be00d2ee63e1755d50b57b8464c8913a551185e909753f7b6aeb8ad436574a05232c5a79b433c333da02750016333623e6615a7f0c3a70a768f3b94e10cc38b5460519e0d7af67dc9308ab1812c4b351e5ff6af5531056efc2c7a090bd37c62a1091c0bb922b63ba24ae9560d29b9ba9ccd0396cef9470bb140bbf4685240fb05e111c1a440ad92d9771077c367b7b1ff0165bd9f9002a12da9ea42ba3fe2f2edf5c464d3bee786786f0224fc701443c8a97b60d2f7b58ab066ee377b9b7287dc852ad18d3a64c993fa9c745356cfa19d8bd836cdb710063a38b501b230940e4d43b1665f0d384ebeada8ce4a84021df6150e7596ee4d75ab4aca3329c442ee71286ec78c86e874c2d45d53007cd6bafd21f7f17c22f6e8a68ad275ec45daa4c873af237e02e2fb8a1a08bc0b38a1f0e96652acfe3466a661cb5300cc35219ac7c0d79a4a98dd8e0dc633f48029848eacfcb5c2c8d50a8942c77df0d7a406b772d6485a4d4cd2f0f46f",
+   "answer_text": "PS4-RegistKey: 31613262336334640000000000000000\r\nRP-KeyType: 2\r\nRP-Key: b78f8535e0ab086352f50d2b9bf4f43a\r\nPS4-Mac: 020000000001\r\nPS4-Nickname: Test console\r\n",
+   "answer_body": "fd4e7526fb9dccd57ec6fa020a5e3d87f7bc8e3b5032841713fdda020d2a16878ff21d4e0aaa9d3219f5a67b4e5c787266c7b5a07d20cccf5ed86cad8180fe1c1e57e1275dac1a9ad45049682cf4caea0bbf7af975d03d509260d9915ea780c8d0a3db92c714543b5eafd03b6ad3e7c945f6397a5cee6d6d66451209a95716e39999e2847c0bfa653cf92cbfb61f16d841e6c6f03ffb8d541db1ffec44"
+  },
+  "ps5": {
+   "filler": "2682a1b01991994851261f47de4977238eb54a91bf05ba7c938e83ad591ffd6140a4364f9974757e02c8d67f7a65ba225d06a5b5babdbee135ba1f03af01e66e7c5b2964139bd081bba0e17f6670e6e411f8324432f7263915215035acec73e75422f6f8790d8f621f78e411189aa0d5410062ce5f14cbb0935bdaf9010bfef785538d2a343c0166bc494ff02571e779b893470138d673658fc15067faa01e6dac9a625b70c170d8ba5026316648c49274f53b3422f488b213ddde9187693f991ec7090f5ec114fca90280455efda2aefebad51651f047712997de01f5334382f524eca2cc9df87b8b6c0877ec278d740f4a30d4b0678888f28063082f40919ec59c4884ae00d51058224607b30b08f3a70e7ea1a88f4e1be6883c15c98e37b81d3c93eff0fed9397de4d7f8d1dbaf0615ab557b1609c33b71d62b557d2dbb2341647d9da54c3b668b830ee7a4a14f2dcb2ed666124615aeb805102557425f4e5119b734806d5e6e06da587bf9195fedcb7f54cc8ec42fba31be58f6238b8b57c28d3ce3a68da59471615d806568aaab1a699fe91dd350c7b6254c0258f0adf49369e47f371e50d770479922054a4993eb4d601db1cfd71c6fca27bdb066d3cde4101841091f98cc691eb6f5143016d66f632f9ff51b73102522566683975834",
+   "salt": "ae6be050dd72ac478b959b3245072e50",
+   "number_on_screen": "12345678",
+   "account": "0x123456789abcdef",
+   "key_row": 8,
+   "mask_row": 4,
+   "masked_salt": "23061137dc4b0b7def155a01643d9a9d",
+   "key": "ee5596af759d19f28411c2ebeb7542d8",
+   "text": "Client-Type: dabfa2ec873de5839bee8d3f4c0239c4282c07c25c6077a2931afcf0adc0d34f\r\nNp-AccountId: 782riWdFIwE=\r\n",
+   "body": "2682a1b01991994851261f47de4977238eb54a91bf05ba7c938e83ad591ffd6140a4364f9974757e02c8d67f7a65ba225d06a5b5babdbee135ba1f03af01e66e7c5b2964139bd081bba0e17f6670e6e411f8324432f7263915215035acec73e75422f6f8790d8f621f78e411189aa0d5410062ce5f14cbb0935bdaf9010bfef785538d2a343c0166bc494ff02571e779b893470138d673658fc15067faa01e6dac9a625b70c170d8ba5026316648c49274f53b3422f488b213ddde9187693f991ec7090f5ec114ef155a01643d9a9daefebad51651f047712997de01f5334382f524eca2cc9df87b8b6c0877ec278d740f4a30d4b0678888f28063082f40919ec59c4884ae00d51058224607b30b08f3a70e7ea1a88f4e1be6883c15c98e37b81d3c93eff0fed9397de4d7f8d1dbaf0615ab557b1609c33b71d62b557d2dbb2341647d9da54c3b668b830ee7a4a14f2dcb2ed666124615aeb805102557425f4e5119b734806d5e6e06da587bf9195fedcb7f54cc8ec42fba31be58f6238b8b57c28d3ce3a68da59471615d806568aaab1a23061137dc4b0b7d254c0258f0adf49369e47f371e50d770479922054a4993eb4d601db1cfd71c6fca27bdb066d3cde4101841091f98cc691eb6f5143016d66f632f9ff51b731025225666839758345732e155b786bf23da8c31f8591a546030492cdc2478677ff4002ea4b428da934565431f6c827f9d04375153435f73f8a7d290a2fe4fc7eb0c00829dcedb508c445aec11543401f65e496856cdd0206f4e941292473393e2220d2cb4607fc06d814a6686dc481f9e0c4e88",
+   "answer_text": "PS5-RegistKey: 31613262336334640000000000000000\r\nRP-KeyType: 2\r\nRP-Key: b78f8535e0ab086352f50d2b9bf4f43a\r\nPS5-Mac: 020000000001\r\nPS5-Nickname: Test console\r\n",
+   "answer_body": "440dbd1d8b97f51ed0881fa700441531e56bd2fc12e77c93671e394f3dc7bb9feec2d681a2ed0328d746f1cacbc8df20e817f4d8bd0137dfeda885d794fe6f73305301be848a90e4e182246cf228f7a9974255a2a26d8872f1bd0a8f7a0ad985e60f609101ce05d0979e920df4884ea970fcde04be209e3817c92f5af3e841dacda08803f80e2f14ec982ceefba831708b991540a541b7b37e58815baa"
+  }
+ },
+ "session": {
+  "ps4": {
+   "nonce": "d7a1625338144c7aeab79808a417456b",
+   "rp_key": "b78f8535e0ab086352f50d2b9bf4f43a",
+   "key": "d1b2aedac3b516c69ce0ea511322413e",
+   "salt": "3c9b15090f1620650eba78b21e81e3a2",
+   "device_id": "00180000000700400080e25e4aa72b39ae480a980037471622e0000000000000",
+   "RP-Auth": "pJ+vDgkdhWjSGsv1uGYz/Q==",
+   "RP-Did": "T94S0wGjseX0gfvvq4jc6OXPRdfh3eRUncMqGt+pQE4=",
+   "RP-OSType": "MkuPbssiD68+wg==",
+   "RP-StartBitrate": "lLvyow==",
+   "RP-Server-Type": "lf6dbDp+sQzSGsv1uGYz/Q==",
+   "message_session_id_from_console_counter_1": "000000290033000005f623e132908493c33920d0834c93b491bcbd2b1c7d65cec484f147e6a4f61ff55ddd2a650733f048",
+   "message_passcode_1234_from_client_counter_4": "00000004800400002f556862",
+   "launch_text_example": "{\"handshakeKey\":\"EoaODmq++LC12X/y/SxnPg==\"}",
+   "launch_text_hidden": "7tz1DVQawmSzca6+3R8Rx4silkor8p2vcnUXs94NUsqqSmAdkJfMmPXVNXc="
+  },
+  "ps5": {
+   "nonce": "3d8a9121c87977624a90ff187fb5cd22",
+   "rp_key": "b78f8535e0ab086352f50d2b9bf4f43a",
+   "key": "9c67eee8b73125e2db82362ca465dfc9",
+   "salt": "a13b1a88db29f5b9a6edb7b4e179c7d3",
+   "device_id": "00180000000700400080e25e4aa72b39ae480a980037471622e0000000000000",
+   "RP-Auth": "oa1kBeSYJkuOYPqoO/48tg==",
+   "RP-Did": "rGwkMZIu/ESAITsRfwTZKY6JxiUxLZQIzROzS3l+Occ=",
+   "RP-OSType": "NEzZ8KOzWsGk8Q==",
+   "RP-StartBitrate": "cJUNJg==",
+   "RP-StreamingType_h264": "z8zymQ==",
+   "RP-Server-Type": "ksxWZ9f7Ei+OYPqoO/48tg==",
+   "message_session_id_from_console_counter_1": "0000002900330000e6441503a11dc932b799e02e57c09675582f18e96db829dc26c07dc3343183271f1a99cae726868831",
+   "message_passcode_1234_from_client_counter_5": "0000000480040000acba522f",
+   "launch_text_example": "{\"handshakeKey\":\"EoaODmq++LC12X/y/SxnPg==\"}",
+   "launch_text_hidden": "6+4+BrmfYUfvC5/jXocejEDDe9Eg5JEthCdglLgDAMbMgzhlHFUC7y6x8Tw="
+  }
+ },
+ "stream_keys": {
+  "H": "12868e0e6abef8b0b5d97ff2fd2c673e",
+  "client_private": "6389fa4edb00d6e5f3c3e0bd6a51ee95f707526f6f7fa53ea48e1cb25cd2da92",
+  "client_public": "04aad04fcf6d391a601f6cb309f41ba93784cc52ba422faa309229c09a53d053aa526c1aa0e230905f51217529bbde0c4253d3e706c79ba3ab2396884cbedf0ca2",
+  "client_signature": "bf211183e221762703aeffc8bcc5516804a70dddb24e291c96a77cc951bfec9b",
+  "console_private": "199953d8bcb35a6974c54c21951b508eca9d97fd192028e52b79a393bc3902b6",
+  "console_public": "04ea3e2ff1d6a83971044d6de058a766925b6946638e8ff90300e0acf48a7094d6201e22670b45053e0d6c14d8be442dbc3e434f3a2e911b34126d5fe7b8d91526",
+  "console_signature": "6c2438ef725f58f9b9b14b59b2976c69b4b7f9b06b902151a3c606af8f57fff8",
+  "Z": "db33ba239a55070b52760afa516a14427cf659750caabbb41ebb81302369fa32",
+  "to_console": {
+   "K": "2a468f00382544bc8c2cc87ef09916f2",
+   "V": "45172d73a41e3a13a58961597b516fd0",
+   "C0": "49335abe666dfa3472494389cb9439b0",
+   "key_stream_32_bytes_at": {
+    "0": "505c1a2101dd3ba9fcfb4fa193366cfae2e4d5cf70c543a2eb655269ca4ac2d1",
+    "16": "e2e4d5cf70c543a2eb655269ca4ac2d185633a667e0d8a3171d40e14c33032c6",
+    "5": "dd3ba9fcfb4fa193366cfae2e4d5cf70c543a2eb655269ca4ac2d185633a667e",
+    "100000": "07a5ebc75f0b2978760cdf570529a0217c409fd6d0fcfc762d1c313fbe1d43f8",
+    "4294968352": "5e57321b777ef6a454cf76275ff3c3094b4001fabdcbd04db68cdaa73ab917e4"
+   },
+   "check_key_at": {
+    "0": "49335abe666dfa3472494389cb9439b0",
+    "45000": "49335abe666dfa3472494389cb9439b0",
+    "45001": "fdb97e19ff61c950d868691c7df08abd",
+    "4294968352": "f3262486ec3a7382125c5901f8cf3f70"
+   }
+  },
+  "to_client": {
+   "K": "9a3398a26ee138db3455f4f1685d9c42",
+   "V": "66cb989073491ffbbb079d33b7fb323d",
+   "C0": "1bc7c2bd1647e5d7feae1ef4a846794b",
+   "key_stream_32_bytes_at": {
+    "0": "9eb40e4431fa1a54f336d033941c5a97956471548ad7aa2b95b1ff65948958b9",
+    "16": "956471548ad7aa2b95b1ff65948958b95fad64938408becabfd9ebdeaf6f24a9",
+    "5": "fa1a54f336d033941c5a97956471548ad7aa2b95b1ff65948958b95fad649384",
+    "100000": "c588f5c88767a56fdfc8a5726aa12763958ac999cca54f0c71c4c510f327c51c",
+    "4294968352": "70a8f8c88155c49aaf455c33bac7d177ed50d82c32843ebd01b80d232126a417"
+   },
+   "check_key_at": {
+    "0": "1bc7c2bd1647e5d7feae1ef4a846794b",
+    "45000": "1bc7c2bd1647e5d7feae1ef4a846794b",
+    "45001": "c94ea5b3c99f40d921c2567986be777c",
+    "4294968352": "32115383834db2becd613e7c95b64095"
+   }
+  }
+ },
+ "pad": {
+  "state_content_at_rest": "a0ff7fff7fff7fff7f9999ff7ffef7ef1f0000000000000000",
+  "state_content_moving": {
+   "turning": [
+    1.5,
+    -2,
+    0
+   ],
+   "acceleration": [
+    0.1,
+    0.9,
+    -0.2
+   ],
+   "orientation_xyzw": [
+    0.1,
+    -0.7,
+    0.1,
+    -0.7
+   ],
+   "sticks": [
+    32767,
+    -32768,
+    100,
+    -100
+   ],
+   "content": "a065867777ff7f8e820997e07a1b3952007fff80000064ff9c",
+   "rounding": "down; one unit either way is harmless"
+  }
+ },
+ "datagrams": {
+  "alive_message_to_console": {
+   "connection": "11223344",
+   "number": 7,
+   "channel": 1,
+   "position": 32,
+   "datagram": "0011223344e903707a000000200001000f0000000700010000000803"
+  },
+  "data_received_to_console": {
+   "connection": "11223344",
+   "number": 9,
+   "position": 48,
+   "datagram": "00112233441dc040660000003003000010000000090001900000000000"
+  },
+  "loss_report_to_console": {
+   "received": 120,
+   "lost": 3,
+   "position": 64,
+   "datagram": "05000000780003fd51a46000000040"
+  },
+  "picture_to_client": {
+   "packet": 1,
+   "frame": 1,
+   "content": "00000000000109100000",
+   "position": 45056,
+   "datagram": "020001000100000000030d69cf4c0000b000000000d6230ae920fd1163d03d"
+  },
+  "sound_to_client_ps4": {
+   "packet": 5,
+   "frame": 5,
+   "content": "82504e7f7a0792cec6fbcd64e12efa88d48a0461f77faf9dcd57f39e8070d0e8",
+   "means": "one new unit (frame 5) and one repeated (frame 4), 16 bytes each",
+   "position": 4294968352,
+   "datagram": "030005000500011011059ed9a3c600000420006f0096534883ac73c743c047c0085e9f565fb93b093e8900fe9850ed827bc4be"
+  },
+  "pad_state_to_console": {
+   "number": 0,
+   "position": 80,
+   "datagram": "06000000000000507940899b39a712b63fe0b95a28ed24f95acad062e6e2ead34a56987498"
+  },
+  "pad_events_to_console": {
+   "means": "cross pressed (event 0), then released (event 1)",
+   "number": 1,
+   "content": "8088008088ff",
+   "position": 128,
+   "datagram": "0100010100000080ebd0325decc32661813f",
+   "touch_example": "finger 5 down at x 960, y 471: d0053c01d7"
+  }
+ },
+ "repair": [
+  {
+   "k": 4,
+   "m": 1,
+   "c": [
+    [
+     1,
+     142,
+     244,
+     71
+    ]
+   ],
+   "own_units": [
+    "265bb3e17836517fbe4d4c015e075a39",
+    "4f5f781ea48ca02c5004170138b184e1",
+    "f046df251512d41bb90b265c50978773",
+    "2cf89f2089709aeb4d7fd072845671cc"
+   ],
+   "repair_units": [
+    "d40ddf0eb762e5935e6b142953cc3e2e"
+   ]
+  },
+  {
+   "k": 5,
+   "m": 2,
+   "c": [
+    [
+     142,
+     244,
+     71,
+     167,
+     122
+    ],
+    [
+     244,
+     142,
+     167,
+     71,
+     186
+    ]
+   ],
+   "own_units": [
+    "d8df05c8b464b1a40f940aa87fcbcf5dceeffd9d3d508344",
+    "0a9f2a08b7ba98ab34db5d75a8cdd4628bbc8f95c193b73c",
+    "50ee4c1eccb222a3dd27fd71cc592d811027fe6a2d3d1001",
+    "157f60f13063257274c6e1d7d73117f2cb8896877be22459",
+    "2b490a9fb26d893ef896166bb34fe0977df499d828273079"
+   ],
+   "repair_units": [
+    "5f0d9a3dc87acdc52ec47a856731c232ef535428885051f9",
+    "ab3d9b420e243bb9cd5b6d2077eecaace244656db73545c7"
+   ]
+  },
+  {
+   "k": 9,
+   "m": 3,
+   "c": [
+    [
+     244,
+     71,
+     167,
+     122,
+     186,
+     173,
+     157,
+     221,
+     152
+    ],
+    [
+     142,
+     167,
+     71,
+     186,
+     122,
+     157,
+     173,
+     152,
+     221
+    ],
+    [
+     1,
+     122,
+     186,
+     71,
+     167,
+     221,
+     152,
+     173,
+     157
+    ]
+   ],
+   "own_units": [
+    "d6c11f6757c07823108b27fdbdef9869ff2e3b27c8479d716c1b52712136c73e",
+    "7b93566cae73ac49386415faee30c3d6d81d4f7429ed5a3e18d1b2e709b74b1f",
+    "07818d7c687f38ca98ea672ad54456df2dcc989026cc599c61f0ebc0b2618c98",
+    "7502b87586c0c668e329d26eaa7f3d13c0fb3afccfcdcf324bd8eae734cdff79",
+    "1420bef569b640d21850c424e54c0998fa77ab2c3d4bcbc06e0f39055ff63d08",
+    "874928d535fe602856d8804d5c751b8034f63b75189f55f479f916e0e8f20b26",
+    "4707ec2cd80a0845c71d17f3186d1123dded9df94740bad379a7d8f7883f98c7",
+    "1258b8bace7be96ea460729894bacd56530bb011ef5703670ee5d9a58b9399fd",
+    "472d4dfcdfc42ee72193a864d1f56aa5d0699fa0db1b6b37c9aa740f1bd1089f"
+   ],
+   "repair_units": [
+    "29cff0ee83ada2c15b8df0c3eaf4c4b9d786004f0958568ce1d4243fae7a6c7b",
+    "b447f2d955a5e4fb97755dfc364b6325fa7329ec3e4f3c50bc15cf5158301be0",
+    "8b860a19239b0f9f7c7a702ce73bc25757de1d9180dac2a3fadab7fe19608c7b"
+   ]
+  }
+ ]
+}

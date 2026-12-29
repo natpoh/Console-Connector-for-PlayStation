@@ -1,0 +1,27 @@
+#include <winver.h>
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION @VERSION_NUMBERS@,0
+PRODUCTVERSION @VERSION_NUMBERS@,0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+{
+    BLOCK "StringFileInfo"
+    {
+        BLOCK "040904b0"
+        {
+            VALUE "CompanyName", "natpoh"
+            VALUE "FileDescription", "@BRIDGE_TITLE@ (unofficial, not by Sony)"
+            VALUE "FileVersion", "@PROJECT_VERSION@"
+            VALUE "InternalName", "@BRIDGE_NAME@"
+            VALUE "LegalCopyright", "Copyright (c) 2026 natpoh, MIT License"
+            VALUE "OriginalFilename", "@BRIDGE_NAME@.exe"
+            VALUE "ProductName", "@BRIDGE_TITLE@"
+            VALUE "ProductVersion", "@PROJECT_VERSION@"
+        }
+    }
+    BLOCK "VarFileInfo"
+    {
+        VALUE "Translation", 0x409, 1200
+    }
+}
